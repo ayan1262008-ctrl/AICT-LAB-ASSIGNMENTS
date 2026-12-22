@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}IronCore Fitness{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="{{ url_for('home') }}"><span class="brand-mark">I</span> IRONCORE<span class="brand-light"> FITNESS</span></a>
+    <nav>
+      <a href="{{ url_for('home') }}">Home</a>
+      <a href="{{ url_for('about') }}">About Us</a>
+      <a href="{{ url_for('membership') }}">Membership</a>
+    </nav>
+    <a class="nav-cta" href="{{ url_for('membership') }}">JOIN NOW</a>
+  </header>
+  <main>{% block content %}{% endblock %}</main>
+  <footer><strong>IRONCORE FITNESS</strong><span>Build strength. Build confidence. Build yourself.</span><small>© 2026 IronCore Fitness Gym Management System</small></footer>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block title %}Home | IronCore Fitness{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="hero-copy"><p class="eyebrow">YOUR FITNESS JOURNEY STARTS HERE</p><h1>STRONGER<br><em>EVERY DAY.</em></h1><p class="hero-text">A better you begins with one decision. Train with purpose, stay consistent, and reach your fitness goals with IronCore.</p><a class="button" href="{{ url_for('membership') }}">EXPLORE MEMBERSHIPS <span>→</span></a><div class="hero-stats"><div><b>10+</b><small>YEARS EXPERIENCE</small></div><div><b>500+</b><small>ACTIVE MEMBERS</small></div><div><b>12</b><small>PRO TRAINERS</small></div></div></div>
+  <div class="hero-art"><div class="sun"></div><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div><div class="athlete">✦</div><div class="art-label">NO EXCUSES<br><b>JUST RESULTS.</b></div><div class="vertical-text">DISCIPLINE · POWER · PROGRESS</div></div>
+</section>
+<section class="section highlights"><div class="section-heading"><p class="eyebrow">WHY CHOOSE US</p><h2>BUILT FOR <em>YOUR BEST.</em></h2></div><div class="feature-grid">{% for item in highlights %}<article class="feature-card"><span class="feature-number">0{{ loop.index }}</span><h3>{{ item.title }}</h3><p>{{ item.description }}</p></article>{% endfor %}</div></section>
+{% endblock %}

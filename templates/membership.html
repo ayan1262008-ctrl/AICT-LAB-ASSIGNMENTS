@@ -1,0 +1,6 @@
+{% extends 'base.html' %}
+{% block title %}Membership | IronCore Fitness{% endblock %}
+{% block content %}
+<section class="page-hero centered"><p class="eyebrow">FIND YOUR FIT</p><h1>CHOOSE YOUR<br><em>PLAN.</em></h1><p>Simple membership options to help you stay active and reach your goals.</p></section>
+<section class="section plans-section"><div class="plans-grid">{% for plan in plans %}<article class="plan-card {% if loop.index == 2 %}featured-plan{% endif %}">{% if loop.index == 2 %}<span class="popular">MOST POPULAR</span>{% endif %}<p class="plan-kicker">MEMBERSHIP {{ loop.index }}</p><h2>{{ plan.name }}</h2><div class="price">{{ plan.price }}<small>{{ plan.period }}</small></div><ul>{% for feature in plan.features %}<li><span>✓</span>{{ feature }}</li>{% endfor %}</ul><a class="button plan-button" href="mailto:info@ironcore.example?subject=Membership%20Enquiry">CHOOSE PLAN <span>→</span></a></article>{% endfor %}</div><p class="note">Note: Prices are sample educational project values and can be changed by the gym.</p></section>
+{% endblock %}
